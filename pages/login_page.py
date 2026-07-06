@@ -1,5 +1,5 @@
 from selenium .webdriver.common.by import By
-from Demo_Tricentis_framework.pages.base_page import BasePage
+from pages.base_page import BasePage
 class LoginPage(BasePage):
     login_link=(By.LINK_TEXT,"Log in")
     email=(By.ID,"Email")
