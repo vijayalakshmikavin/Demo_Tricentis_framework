@@ -1,16 +1,16 @@
 import pytest
 from selenium import webdriver
-'''@pytest.fixture
+@pytest.fixture
 
 def setup_and_teardown():
     driver=webdriver.Chrome() ##setup
     driver.maximize_window()
     driver.get("https://demowebshop.tricentis.com/")
     yield driver
-    driver.quit()## teardown'''
+    driver.quit()## teardown
 
 ### cross browser testing
-@pytest.fixture(params=['chrome','edge','firefox'])
+'''@pytest.fixture(params=['chrome','edge','firefox'])
 def setup_and_teardown(request):
     parameter = request.param
     if parameter =='chrome':
@@ -22,5 +22,5 @@ def setup_and_teardown(request):
     driver.maximize_window()
     driver.get("https://demowebshop.tricentis.com/")
     yield driver
-    driver.quit()
+    driver.quit()'''
 
