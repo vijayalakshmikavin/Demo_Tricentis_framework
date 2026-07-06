@@ -1,4 +1,4 @@
-from Demo_Tricentis_framework.pages.login_page import LoginPage
+from pages.login_page import LoginPage
 import pytest
 @pytest.mark.smoke
 def test_valid_login(setup_and_teardown):
